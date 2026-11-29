@@ -1,7 +1,7 @@
 {
-  "version": "1.8.137",
-  "release_date": "2026-11-28",
-  "notes": "Sincronización más liviana: la revisión de cambios en SharePoint pasa de 15 consultas a una y la primera sincronización después de actualizar tarda cerca de la mitad. El PDF de la fila elegida se prepara solo y abre al instante; los PDF ya abiertos se conservan en el equipo con cada actualización. Al guardar aparece de inmediato el aviso de guardado mientras se envía a SharePoint.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.137/ControlFacturas_Portable.zip",
-  "sha256": "4e54fe9424a5f39f936a5a8ba6225bea0cec638946a4185c0bcca5e613e61f16"
+  "version": "1.8.138",
+  "release_date": "2026-11-29",
+  "notes": "La primera sincronización después de actualizar lee las listas de SharePoint al mismo tiempo: pasa de cerca de un minuto a menos de media. Incluye las mejoras de la 1.8.137 (revisión de cambios con una sola consulta, PDF de la fila preparado al instante, aviso inmediato de guardado y PDF conservados en cada actualización).",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.138/ControlFacturas_Portable.zip",
+  "sha256": "5d6ae0c976b200fcc6b4f190a3d13c8d56c5e936a066e4ba53781cf727998d50"
 }
