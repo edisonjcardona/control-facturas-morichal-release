@@ -1,7 +1,7 @@
 {
-  "version": "1.8.136",
+  "version": "1.8.137",
   "release_date": "2026-11-28",
-  "notes": "Más velocidad: guardar en Contabilidad toma alrededor de un segundo; un PDF ya visto se muestra de inmediato mientras se confirma con SharePoint (la actualización conserva los PDF guardados en el equipo); programar y pagar varios documentos los comprueba al tiempo. Anticipos: un cruce que no se completa ya no bloquea los demás, y una factura revisada sin cruce se puede cruzar después.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.136/ControlFacturas_Portable.zip",
-  "sha256": "fd0bcac65790ca5d129064534176205c10b02e5279dd351ded38a43934ac7c2f"
+  "notes": "Sincronización más liviana: la revisión de cambios en SharePoint pasa de 15 consultas a una y la primera sincronización después de actualizar tarda cerca de la mitad. El PDF de la fila elegida se prepara solo y abre al instante; los PDF ya abiertos se conservan en el equipo con cada actualización. Al guardar aparece de inmediato el aviso de guardado mientras se envía a SharePoint.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.137/ControlFacturas_Portable.zip",
+  "sha256": "4e54fe9424a5f39f936a5a8ba6225bea0cec638946a4185c0bcca5e613e61f16"
 }
