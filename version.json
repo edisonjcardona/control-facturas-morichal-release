@@ -1,7 +1,7 @@
 {
-  "version": "1.8.138",
-  "release_date": "2026-11-29",
-  "notes": "La primera sincronización después de actualizar lee las listas de SharePoint al mismo tiempo: pasa de cerca de un minuto a menos de media. Incluye las mejoras de la 1.8.137 (revisión de cambios con una sola consulta, PDF de la fila preparado al instante, aviso inmediato de guardado y PDF conservados en cada actualización).",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.138/ControlFacturas_Portable.zip",
-  "sha256": "5d6ae0c976b200fcc6b4f190a3d13c8d56c5e936a066e4ba53781cf727998d50"
+  "version": "1.8.139",
+  "release_date": "2026-11-30",
+  "notes": "Proveedores y terceros: para crear uno bastan el NIT y el nombre (se guarda en mayúsculas); el tipo y la evaluación son opcionales. En «Crear proveedor» se escribe primero el NIT y, si ya existe, se trae el tercero sin duplicarlo. La lista de proveedores muestra todos los terceros como aprobados, salvo quien se evaluó y no alcanzó el puntaje.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.139/ControlFacturas_Portable.zip",
+  "sha256": "ef9e9c0fffca308163e487a0e49e5665edbc3e7da57e8bb73bf3e5b325ad506c"
 }
