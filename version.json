@@ -1,7 +1,7 @@
 {
-  "version": "1.8.140",
-  "release_date": "2026-11-30",
-  "notes": "Tesorería: el informe de pagos en Excel incluye el centro de costos, además de obra y beneficiario, para poder filtrarlo. Anular documento: si su carpeta ya no existe en SharePoint, se anula el registro y el consecutivo queda reservado.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.140/ControlFacturas_Portable.zip",
-  "sha256": "479221f75dbacf8a58ba447a7cff8ae464d8b0b73433eaa43dd24d98dabbf0f6"
+  "version": "1.8.141",
+  "release_date": "2026-12-01",
+  "notes": "Pagados: los documentos unidos a su egreso abren siempre el PDF completo, en el histórico, el visor de facturas y Autorizaciones. Abonos: el egreso se ve completo (egreso, comprobante, facturas y soportes) sin mover los originales; la factura sigue viva con su saldo.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.141/ControlFacturas_Portable.zip",
+  "sha256": "378abff93420428b3fd7e7cb474e092753fcce714771dda9b37bf2a4a69352d5"
 }
