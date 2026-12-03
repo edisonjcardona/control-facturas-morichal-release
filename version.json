@@ -1,7 +1,7 @@
 {
-  "version": "1.8.141",
-  "release_date": "2026-12-01",
-  "notes": "Pagados: los documentos unidos a su egreso abren siempre el PDF completo, en el histórico, el visor de facturas y Autorizaciones. Abonos: el egreso se ve completo (egreso, comprobante, facturas y soportes) sin mover los originales; la factura sigue viva con su saldo.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.141/ControlFacturas_Portable.zip",
-  "sha256": "378abff93420428b3fd7e7cb474e092753fcce714771dda9b37bf2a4a69352d5"
+  "version": "1.8.142",
+  "release_date": "2026-12-03",
+  "notes": "Notas crédito: Contabilidad avisa cuando hay una sin cruzar; «Cruzar y restar» descuenta su valor neto de la factura en la casilla «Nota crédito aplicada» y la deja en estado Cruce (reversible). Una nota crédito no se puede marcar pagada. Al corregir la fecha de un pago a otro mes, la carpeta del egreso pasa sola a ese mes. Actualice todos los computadores antes de cruzar.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.142/ControlFacturas_Portable.zip",
+  "sha256": "4817d7ee0c6e6a37803ce676cf4a694e1bc4004cf043ea6c67e6c8582dcb985c"
 }
