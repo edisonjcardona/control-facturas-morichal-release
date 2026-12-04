@@ -1,7 +1,7 @@
 {
-  "version": "1.8.143",
+  "version": "1.8.144",
   "release_date": "2026-12-04",
-  "notes": "Tesorería: al pagar con valor adicional, el total ya lo suma y avisa si falta escribir la observación; «Registrar pago» se habilita al escribirla.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.143/ControlFacturas_Portable.zip",
-  "sha256": "54e03b09ab722acf7f978192a30a4f032494fa347b22e1bef59aacfe2a0ff738"
+  "notes": "Se pueden editar terceros (nombre y NIT) y cambiar el tercero de cotizaciones y cuentas de cobro antes de pagarlas (no si están en programación). Anticipos: los valores pagados de más ya se ven en la primera página, en «Saldo disponible»; el egreso muestra el total pagado al banco.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.144/ControlFacturas_Portable.zip",
+  "sha256": "4a008236c67d8c118cdf6b5afe95b8315347920a36f7938b393c14d98deda901"
 }
