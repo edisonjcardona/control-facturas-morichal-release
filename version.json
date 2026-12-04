@@ -1,7 +1,7 @@
 {
-  "version": "1.8.142",
-  "release_date": "2026-12-03",
-  "notes": "Notas crédito: Contabilidad avisa cuando hay una sin cruzar; «Cruzar y restar» descuenta su valor neto de la factura en la casilla «Nota crédito aplicada» y la deja en estado Cruce (reversible). Una nota crédito no se puede marcar pagada. Al corregir la fecha de un pago a otro mes, la carpeta del egreso pasa sola a ese mes. Actualice todos los computadores antes de cruzar.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.142/ControlFacturas_Portable.zip",
-  "sha256": "4817d7ee0c6e6a37803ce676cf4a694e1bc4004cf043ea6c67e6c8582dcb985c"
+  "version": "1.8.143",
+  "release_date": "2026-12-04",
+  "notes": "Tesorería: al pagar con valor adicional, el total ya lo suma y avisa si falta escribir la observación; «Registrar pago» se habilita al escribirla.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.143/ControlFacturas_Portable.zip",
+  "sha256": "54e03b09ab722acf7f978192a30a4f032494fa347b22e1bef59aacfe2a0ff738"
 }
