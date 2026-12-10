@@ -1,7 +1,7 @@
 {
-  "version": "1.8.144",
-  "release_date": "2026-12-04",
-  "notes": "Se pueden editar terceros (nombre y NIT) y cambiar el tercero de cotizaciones y cuentas de cobro antes de pagarlas (no si están en programación). Anticipos: los valores pagados de más ya se ven en la primera página, en «Saldo disponible»; el egreso muestra el total pagado al banco.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.144/ControlFacturas_Portable.zip",
-  "sha256": "4a008236c67d8c118cdf6b5afe95b8315347920a36f7938b393c14d98deda901"
+  "version": "1.8.145",
+  "release_date": "2026-12-10",
+  "notes": "Egresos: corregidas las causas de los «Pendientes por subir» (PDF repetidos o renombrados, PDF con contraseña y archivo histórico de cotizaciones). Un PDF con contraseña ahora se rechaza al adjuntarlo. Compras: quien tenga una obra asignada ve todos los documentos de esa obra. Asistente: consultas libres, contabilidad, guía en pantalla y dictado en vivo.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.145/ControlFacturas_Portable.zip",
+  "sha256": "baf8f120e6dc8775665e2c8b021a457aafb5a8766e2df4c260949b3ca6df7c79"
 }
