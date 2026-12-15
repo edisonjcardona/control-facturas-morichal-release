@@ -1,7 +1,7 @@
 {
-  "version": "1.8.145",
-  "release_date": "2026-12-10",
-  "notes": "Egresos: corregidas las causas de los «Pendientes por subir» (PDF repetidos o renombrados, PDF con contraseña y archivo histórico de cotizaciones). Un PDF con contraseña ahora se rechaza al adjuntarlo. Compras: quien tenga una obra asignada ve todos los documentos de esa obra. Asistente: consultas libres, contabilidad, guía en pantalla y dictado en vivo.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.145/ControlFacturas_Portable.zip",
-  "sha256": "baf8f120e6dc8775665e2c8b021a457aafb5a8766e2df4c260949b3ca6df7c79"
+  "version": "1.8.146",
+  "release_date": "2026-12-15",
+  "notes": "Pagos: se puede terminar la corrección del valor de un pago libre que quedaba atascado. Pendientes por subir: si un cambio no llega a SharePoint, la persona ve el error en el momento, con dónde está y cómo arreglarlo, y ese documento no avanza hasta resolverlo. Los PDF con clave piden la clave al adjuntarlos. Edición: el aviso de «otra persona está editando» ya no depende de la fecha del PC y se libera si la ventana queda sin uso. Programación de pagos: si un documento ya está programado, se avisa antes de guardar y se quita solo ese sin perder el resto.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.146/ControlFacturas_Portable.zip",
+  "sha256": "9be723b137b2a503140d1487befe2637e3b81bba5e4e351eb36f49c71579851c"
 }
