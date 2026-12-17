@@ -1,7 +1,7 @@
 {
-  "version": "1.8.146",
-  "release_date": "2026-12-15",
-  "notes": "Pagos: se puede terminar la corrección del valor de un pago libre que quedaba atascado. Pendientes por subir: si un cambio no llega a SharePoint, la persona ve el error en el momento, con dónde está y cómo arreglarlo, y ese documento no avanza hasta resolverlo. Los PDF con clave piden la clave al adjuntarlos. Edición: el aviso de «otra persona está editando» ya no depende de la fecha del PC y se libera si la ventana queda sin uso. Programación de pagos: si un documento ya está programado, se avisa antes de guardar y se quita solo ese sin perder el resto.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.146/ControlFacturas_Portable.zip",
-  "sha256": "9be723b137b2a503140d1487befe2637e3b81bba5e4e351eb36f49c71579851c"
+  "version": "1.8.147",
+  "release_date": "2026-12-17",
+  "notes": "Egresos reservados: Brian y Edison pueden apartar números de egreso para usarlos después (Contabilidad → «Crear / consultar» → «Reservar egresos»); al pagar se les pregunta si usan uno reservado. Caja menor: Brian y Edison, con su clave, pueden sacar un documento de caja menor y reabrir su pago desde Contabilidad («Sacar de caja menor y reabrir pago»). «Anular documento» es la única forma de retirar un documento; los botones que solo quitaban un PDF ahora dicen «Quitar archivo». Asistente: ejecuta órdenes y responde sobre toda la aplicación.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.147/ControlFacturas_Portable.zip",
+  "sha256": "af48b007eebbb3609ed8f7cb71035482e5ecc1f65f396f102db226b9829e9aba"
 }
