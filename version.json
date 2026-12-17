@@ -1,7 +1,7 @@
 {
-  "version": "1.8.147",
+  "version": "1.8.148",
   "release_date": "2026-12-17",
-  "notes": "Egresos reservados: Brian y Edison pueden apartar números de egreso para usarlos después (Contabilidad → «Crear / consultar» → «Reservar egresos»); al pagar se les pregunta si usan uno reservado. Caja menor: Brian y Edison, con su clave, pueden sacar un documento de caja menor y reabrir su pago desde Contabilidad («Sacar de caja menor y reabrir pago»). «Anular documento» es la única forma de retirar un documento; los botones que solo quitaban un PDF ahora dicen «Quitar archivo». Asistente: ejecuta órdenes y responde sobre toda la aplicación.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.147/ControlFacturas_Portable.zip",
-  "sha256": "af48b007eebbb3609ed8f7cb71035482e5ecc1f65f396f102db226b9829e9aba"
+  "notes": "Programación de pagos: lo que se digita (valores, fecha, banco y comentarios) ya no se pierde al cerrar el formulario o al quitar documentos que ya estaban programados; solo se descarta si la persona lo decide.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.148/ControlFacturas_Portable.zip",
+  "sha256": "c64a20ba737f56f0e14d46b14683d292c3c3feec9038b0018238d879fd840ec8"
 }
