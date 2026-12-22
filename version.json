@@ -1,7 +1,7 @@
 {
-  "version": "1.8.149",
-  "release_date": "2026-12-17",
-  "notes": "Programación de pagos más ágil: el cálculo de la selección busca cada documento una sola vez y, tras sincronizar, ya no vuelve a «Calculando…». Contabilidad: Brian y Edison pueden reabrir un pago sin egreso desde el detalle del documento («Reabrir pago (con tu clave)»).",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.149/ControlFacturas_Portable.zip",
-  "sha256": "27b61c87e52e633cad5230012b8537302817c5cfce9d26317787af19d7cbfde5"
+  "version": "1.8.150",
+  "release_date": "2026-12-22",
+  "notes": "Tesorería mucho más rápida: abrir paquetes y calcular programaciones pasa de varios segundos a menos de uno, y programar, preparar pagos o ejecutar un paquete ya no congela las demás pantallas. Los egresos ya no quedan esperando cotizaciones que ya estaban archivadas.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.150/ControlFacturas_Portable.zip",
+  "sha256": "2b5a5872c4856c42b2fd6411abfd89c27a5867064eb1c051512fcb65096865b2"
 }
