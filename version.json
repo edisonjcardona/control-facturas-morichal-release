@@ -1,7 +1,7 @@
 {
-  "version": "1.8.150",
+  "version": "1.8.151",
   "release_date": "2026-12-22",
-  "notes": "Tesorería mucho más rápida: abrir paquetes y calcular programaciones pasa de varios segundos a menos de uno, y programar, preparar pagos o ejecutar un paquete ya no congela las demás pantallas. Los egresos ya no quedan esperando cotizaciones que ya estaban archivadas.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.150/ControlFacturas_Portable.zip",
-  "sha256": "2b5a5872c4856c42b2fd6411abfd89c27a5867064eb1c051512fcb65096865b2"
+  "notes": "Lo que se guarda sube a SharePoint de inmediato aunque la sincronización esté leyendo; los botones Sincronizar y Comprobar y recuperar pendientes reintentan en el acto los pendientes con error; el Histórico de pagados carga en segundos.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.151/ControlFacturas_Portable.zip",
+  "sha256": "881dac47ae3a0d43b9280ba72483678adb324c81a359a1bc14112285f71fdd79"
 }
