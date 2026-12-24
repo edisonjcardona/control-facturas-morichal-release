@@ -1,7 +1,7 @@
 {
-  "version": "1.8.151",
-  "release_date": "2026-12-22",
-  "notes": "Lo que se guarda sube a SharePoint de inmediato aunque la sincronización esté leyendo; los botones Sincronizar y Comprobar y recuperar pendientes reintentan en el acto los pendientes con error; el Histórico de pagados carga en segundos.",
-  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.151/ControlFacturas_Portable.zip",
-  "sha256": "881dac47ae3a0d43b9280ba72483678adb324c81a359a1bc14112285f71fdd79"
+  "version": "1.8.152",
+  "release_date": "2026-12-24",
+  "notes": "La aplicación muestra su ventana de inmediato al abrir; pestañas de trabajo para tener varios módulos abiertos a la vez sin perder lo que se está llenando; el asistente responde preguntas administrativas y contables (a quién se le debe más, gastos por obra, qué pagar primero, retenciones) y entrega gráficas, PDF y Excel.",
+  "download_url": "https://github.com/edisonjcardona/control-facturas-morichal-release/releases/download/1.8.152/ControlFacturas_Portable.zip",
+  "sha256": "16e532ea13e0cef60487cfc643b9eacfb90fd4c4528aea0ffa68425daff03450"
 }
